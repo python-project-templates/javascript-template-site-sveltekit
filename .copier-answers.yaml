@@ -1,8 +1,9 @@
 # Changes here will be overwritten by Copier
-_commit: 7a254b7
+_commit: 8ff3159
 _src_path: https://github.com/python-project-templates/base.git
 add_extension: site-sveltekit
 brand_name: Example
+deploy_pages: false
 github: python-project-templates
 project_description: A fast, accessible SvelteKit website.
 project_name: javascript-template-site-sveltekit
